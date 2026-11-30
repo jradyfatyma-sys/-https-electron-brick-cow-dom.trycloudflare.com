@@ -1,1 +1,1 @@
-https://electron-brick-cow-dom.trycloudflare.com
+(https://electron-brick-cow-dom.trycloudflare.com)
